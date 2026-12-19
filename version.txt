@@ -1,7 +1,8 @@
 devon-update-1
-version=0.1
+version=0.2
 minVersion=0.0
-zip=https://github.com/sirex-roblox/D4v0n-Upda1es/releases/download/v0.1/Devon-0.1.zip
-sha256=21713b0e7e1585734774ed6628414fb9487fd76822ae91771ddecf003f5aa1ca
-size=6098096
-note=Первая версия с автообновлением
+zip=https://github.com/sirex-roblox/D4v0n-Upda1es/releases/download/v0.2/Devon-0.2.zip
+sha256=ff02c46950a2e9904abac34fb0819d752a59d5aaaa3b241ed8a38d5543779170
+size=6098372
+note=Проверка автоматического обновления
+note=Срочные исправления можно сделать обязательными для всех
