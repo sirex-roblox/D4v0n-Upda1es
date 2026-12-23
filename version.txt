@@ -1,7 +1,7 @@
 devon-update-1
 version=0.2.0.2
-minVersion=0.2.0.2
+minVersion=0.0
 zip=https://github.com/sirex-roblox/D4v0n-Upda1es/releases/download/v0.2.0.2/Devon-0.2.0.2.zip
-sha256=6ae04dc4313a8694647063783389883b5af6d3fa05c3a97d7ec214ea6dc2893e
+sha256=5978fd05e768b22e25aa456ed9e58b2dec6895665109e15ba5fd5d66f3e08b1b
 size=6127289
-note=Проверка срочного обязательного обновления
+note=Тест отменён
